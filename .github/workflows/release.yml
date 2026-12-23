@@ -16,8 +16,7 @@ concurrency:
 
 jobs:
   build-binary:
-    runs-on: depot-ubuntu-24.04-16
-    container: registry.depot.dev/dwd5s9sq7d:arch-latest
+    runs-on: ubuntu-latest
     permissions:
       contents: read
     outputs:
